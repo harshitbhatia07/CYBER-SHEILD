@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CyberShield | Cybersecurity Toolkit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-icon">🛡</span> Cyber<span>Shield</span></a>
+    <span class="status"><i></i> LOCAL DEMO</span>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <p class="eyebrow">CYBERSECURITY AWARENESS TOOLKIT</p>
+        <h1>Stay one step ahead<br><span>of online threats.</span></h1>
+        <p class="hero-copy">A beginner-friendly toolkit to learn safer browsing, check password strength, validate IP formats and understand networking basics.</p>
+        <a class="primary-btn" href="#tools">Explore tools <b>↓</b></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="shield">🛡</div><div class="scan-line"></div>
+        <span class="float-tag tag-one">SECURE</span><span class="float-tag tag-two">● SYSTEM READY</span>
+      </div>
+    </section>
+
+    <section class="stats">
+      <article><strong>04</strong><span>Learning tools</span></article>
+      <article><strong>100%</strong><span>Browser-based</span></article>
+      <article><strong>01</strong><span>Beginner-friendly demo</span></article>
+    </section>
+
+    <section id="tools" class="section">
+      <div class="section-heading"><div><p class="eyebrow">YOUR SECURITY WORKSPACE</p><h2>Explore the toolkit</h2></div><span class="section-note">Choose a tool to get started</span></div>
+      <div class="tool-grid">
+        <button class="tool-card active" data-panel="url-panel"><span class="tool-icon">🔗</span><span><b>URL Safety Check</b><small>Spot common suspicious URL signs</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-panel="password-panel"><span class="tool-icon">🔐</span><span><b>Password Checker</b><small>Review password strength locally</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-panel="ip-panel"><span class="tool-icon">🌐</span><span><b>IP Validator</b><small>Validate IPv4 address format</small></span><span class="arrow">↗</span></button>
+        <button class="tool-card" data-panel="learn-panel"><span class="tool-icon">📡</span><span><b>Networking Basics</b><small>Learn key networking terms</small></span><span class="arrow">↗</span></button>
+      </div>
+    </section>
+
+    <section class="workspace">
+      <div class="workspace-head"><div><p class="eyebrow">INTERACTIVE LAB</p><h2 id="workspace-title">URL Safety Check</h2></div><span class="live-label"><i></i> READY</span></div>
+
+      <div class="panel active" id="url-panel">
+        <p class="panel-intro">Enter a website address to check for common warning signs. This is a basic educational heuristic, not a real-time reputation or malware scan.</p>
+        <label for="url-input">Website URL</label>
+        <div class="input-row"><input id="url-input" type="text" placeholder="https://example.com" autocomplete="off"><button id="check-url" class="primary-btn">Analyze URL</button></div>
+        <div id="url-result" class="result hidden" aria-live="polite"></div>
+        <div class="tip"><b>Safety tip:</b> Never enter passwords or payment details after following an unexpected link.</div>
+      </div>
+
+      <div class="panel" id="password-panel">
+        <p class="panel-intro">Check password characteristics in your browser. Your input is not sent to a server or saved by this demo.</p>
+        <label for="password-input">Enter a sample password</label>
+        <div class="input-row"><input id="password-input" type="password" placeholder="Type a sample password" autocomplete="new-password"><button id="toggle-password" class="secondary-btn">Show</button></div>
+        <div class="meter"><div id="strength-bar"></div></div>
+        <div class="strength-line"><b id="strength-label">No password entered</b><span id="strength-score">0 / 5</span></div>
+        <ul id="password-tips" class="check-list"><li>Use 12 or more characters.</li><li>Mix uppercase, lowercase, numbers and symbols.</li><li>Avoid names, dates and reused passwords.</li></ul>
+      </div>
+
+      <div class="panel" id="ip-panel">
+        <p class="panel-intro">Check whether text follows the standard IPv4 dotted-decimal format. This does not locate or scan the device.</p>
+        <label for="ip-input">IPv4 address</label>
+        <div class="input-row"><input id="ip-input" type="text" placeholder="192.168.1.1" inputmode="decimal"><button id="check-ip" class="primary-btn">Validate IP</button></div>
+        <div id="ip-result" class="result hidden" aria-live="polite"></div>
+        <div class="tip"><b>Example:</b> IPv4 addresses contain four numbers from 0 to 255, separated by dots.</div>
+      </div>
+
+      <div class="panel" id="learn-panel">
+        <p class="panel-intro">Quick definitions of networking concepts covered in beginner cybersecurity training.</p>
+        <div class="concept-grid">
+          <article><b>IP Address</b><p>A numerical address used to identify an interface on an IP network.</p></article>
+          <article><b>DNS</b><p>The Domain Name System translates domain names into IP addresses.</p></article>
+          <article><b>HTTP / HTTPS</b><p>Protocols used for web communication. HTTPS protects traffic using encryption.</p></article>
+          <article><b>TCP / UDP</b><p>Transport protocols. TCP is connection-oriented; UDP sends datagrams without the same connection setup.</p></article>
+          <article><b>Router</b><p>A device that forwards traffic between different networks.</p></article>
+          <article><b>Firewall</b><p>A security control that filters network traffic according to rules.</p></article>
+        </div>
+        <div class="tip"><b>Remember:</b> Learn and test networking tools only on systems and networks you own or have permission to assess.</div>
+      </div>
+    </section>
+
+    <section class="section quiz-section">
+      <div class="section-heading"><div><p class="eyebrow">TEST YOUR KNOWLEDGE</p><h2>Cyber safety quiz</h2></div><span class="section-note">3 quick questions</span></div>
+      <div id="quiz" class="quiz-card">
+        <div class="quiz-top"><span id="question-count">QUESTION 1 OF 3</span><span id="quiz-progress">33%</span></div>
+        <div class="progress-track"><div id="quiz-progress-bar"></div></div>
+        <h3 id="question-text"></h3>
+        <div id="answer-options" class="answer-options"></div>
+        <div class="quiz-bottom"><p id="quiz-feedback" aria-live="polite">Choose the best answer.</p><button id="next-question" class="primary-btn" disabled>Next question →</button></div>
+      </div>
+    </section>
+
+    <footer><div class="brand">🛡 Cyber<span>Shield</span></div><p>Educational mini-project • Built with HTML, CSS & JavaScript</p><small>Disclaimer: This project provides basic client-side checks only. It is not a substitute for professional security software or a penetration test.</small></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
